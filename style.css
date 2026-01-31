@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  background-color: #a3b18a;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: #dad7cd;
+  width: 500px;
+  height: 100%;
+  gap: 5px;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 3px 3px 50px -10px rgba(0, 0, 0, 0.62);
+  margin: 150px auto;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+p {
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 10px;
+}
+
+button {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #588157;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4e724d;
+}
+
+h4 {
+  margin-top: 10px;
+}
